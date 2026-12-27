@@ -1,0 +1,216 @@
+{
+ "journey": [
+  {
+   "n": 1,
+   "kana": "あさひだい",
+   "nama": "朝日台",
+   "romaji": "Asahidai",
+   "arti": "bukit matahari pagi",
+   "waktu": "pagi",
+   "warna": "#F0815A",
+   "v": "fc734ecf",
+   "besar": 2226322,
+   "kanji": 14,
+   "materi": [
+    {
+     "k": "waktu",
+     "L": 9,
+     "judul": "Pagi, siang, malam",
+     "t": 10,
+     "alat": "jam"
+    },
+    {
+     "k": "rumah",
+     "L": 7,
+     "judul": "Di dalam rumah",
+     "t": 9
+    },
+    {
+     "k": "sarapan",
+     "L": 5,
+     "judul": "Meja sarapan",
+     "t": 10
+    },
+    {
+     "k": "kendaraan",
+     "L": 13,
+     "judul": "Naik apa?",
+     "t": 10
+    },
+    {
+     "k": "salam",
+     "L": 1,
+     "judul": "Apartemen salam",
+     "t": 10
+    },
+    {
+     "k": "harga",
+     "L": 16,
+     "judul": "Ini berapa?",
+     "t": 10,
+     "alat": "angka"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kana": "あおぞら",
+   "nama": "青空",
+   "romaji": "Aozora",
+   "arti": "langit biru",
+   "waktu": "siang",
+   "warna": "#1F8FCB",
+   "v": "3849ceae",
+   "besar": 2515423,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "kota",
+     "L": 14,
+     "judul": "Jalan-jalan di kota",
+     "t": 10,
+     "alat": "posisi"
+    },
+    {
+     "k": "kantor",
+     "L": 8,
+     "judul": "Gedung kantor",
+     "t": 10
+    },
+    {
+     "k": "restoran",
+     "L": 6,
+     "judul": "Pesan makanan",
+     "t": 10,
+     "alat": "hitung"
+    },
+    {
+     "k": "formulir",
+     "L": 3,
+     "judul": "Kenalan dan formulir",
+     "t": 10
+    },
+    {
+     "k": "kalender",
+     "L": 12,
+     "judul": "Kalender dan ajakan",
+     "t": 10,
+     "alat": "tanggal"
+    },
+    {
+     "k": "kerja",
+     "L": 10,
+     "judul": "Instruksi di tempat kerja",
+     "t": 9
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kana": "ゆうなぎ",
+   "nama": "夕なぎ",
+   "romaji": "Yuunagi",
+   "arti": "laut tenang saat senja",
+   "waktu": "sore",
+   "warna": "#D9533F",
+   "v": "2d190e25",
+   "besar": 2584416,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "toko",
+     "L": 15,
+     "judul": "Pusat belanja",
+     "t": 10,
+     "alat": "lantai"
+    },
+    {
+     "k": "hobi",
+     "L": 11,
+     "judul": "Hobi dan hari libur",
+     "t": 10,
+     "alat": "sering"
+    },
+    {
+     "k": "keluarga",
+     "L": 4,
+     "judul": "Foto keluarga",
+     "t": 10,
+     "alat": "umur"
+    },
+    {
+     "k": "album",
+     "L": 17,
+     "judul": "Album akhir pekan",
+     "t": 10,
+     "alat": "lampau"
+    },
+    {
+     "k": "hari",
+     "L": 9,
+     "judul": "Tujuh lampion",
+     "t": 10
+    },
+    {
+     "k": "kelas",
+     "L": 2,
+     "judul": "Di sekolah bahasa",
+     "t": 10
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kana": "ほしみざか",
+   "nama": "星見坂",
+   "romaji": "Hoshimizaka",
+   "arti": "lereng melihat bintang",
+   "waktu": "malam",
+   "warna": "#34508C",
+   "v": "26e989c5",
+   "besar": 2594483,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "liburan",
+     "L": 18,
+     "judul": "Papan harapan",
+     "t": 10,
+     "alat": "ingin"
+    },
+    {
+     "k": "stasiun",
+     "L": 13,
+     "judul": "Di dalam stasiun",
+     "t": 10
+    },
+    {
+     "k": "konbinimalam",
+     "L": 16,
+     "judul": "Konbini jam 9 malam",
+     "t": 10,
+     "alat": "diskon"
+    },
+    {
+     "k": "kamar",
+     "L": 7,
+     "judul": "Kamar baru",
+     "t": 10,
+     "alat": "remot"
+    },
+    {
+     "k": "kedai",
+     "L": 5,
+     "judul": "Kedai malam",
+     "t": 10
+    },
+    {
+     "k": "meja",
+     "L": 10,
+     "judul": "Pinjam alat tulis",
+     "t": 10
+    }
+   ]
+  }
+ ]
+}

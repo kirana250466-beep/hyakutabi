@@ -1,0 +1,10 @@
+{
+  // Cloudflare membaca berkas ini saat menayangkan situs. Kalau kamu mengganti "name",
+  // samakan dengan nama proyek yang tampil di dasbor Cloudflare.
+  "name": "hyakutabi",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./situs",
+    "not_found_handling": "404-page"
+  }
+}

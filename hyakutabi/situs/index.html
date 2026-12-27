@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Hyakutabi</title>
+<meta name="description" content="100 journey latihan ujian bahasa Jepang A1 untuk penutur bahasa Indonesia: materi bergambar, choukai, dan dokkai.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0F2036" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-title" content="Hyakutabi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon/ikon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikon/apple-180.png">
+<link rel="preload" href="huruf/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="huruf/zen-maru-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/gaya.css">
+</head>
+<body class="tamu">
+<header class="atas"><div class="isi">
+  <a class="merek" href="#"><b lang="ja">百</b><span>Hyakutabi</span></a>
+  <a class="ukur" href="#" title="Hari belajar berturut-turut"><svg id="u-lampion" viewBox="0 0 52 76" aria-hidden="true"></svg><span id="u-runtun">0</span><span class="sr">hari berturut-turut</span></a>
+  <a class="ukur" href="#" title="Jarak tempuh"><span id="u-km">0 km</span></a>
+  <button class="orang" id="b-setel" aria-label="Kartu penumpang" aria-expanded="false" aria-controls="panel"><span id="o-muka"></span><span class="o-teks"><b id="o-nama"></b><span class="simpan" id="o-simpan"></span></span></button>
+</div>
+<div class="panel" id="panel">
+  <div class="kartu-p" id="k-kartu"></div>
+  <button class="tbl garis" id="a-keluar">Keluar, masuk dengan nama lain</button>
+  <hr>
+  <label for="a-furigana"><span>Furigana<small>Cara baca di atas kanji</small></span><input class="saklar" type="checkbox" id="a-furigana"></label>
+  <label for="a-romaji"><span>Romaji<small>Tulisan Latin di halaman materi</small></span><input class="saklar" type="checkbox" id="a-romaji"></label>
+  <label for="a-efek"><span>Efek suara<small>Bunyi benar, salah, dan kereta</small></span><input class="saklar" type="checkbox" id="a-efek"></label>
+  <hr>
+  <div id="k-pasang"></div>
+  <div class="k-aplikasi" id="k-aplikasi"></div>
+  <hr>
+  <div class="k-aplikasi"><p><b>Pindah perangkat</b><small>HP dan desktop menyimpan progresnya sendiri. Buat cadangan di sini, lalu pulihkan di perangkat lain.</small></p><div class="berdua"><button class="tbl garis" id="a-cadang">Cadangkan</button><button class="tbl garis" id="a-pulih">Pulihkan</button></div></div>
+  <input type="file" id="c-berkas" accept=".txt,.json,text/plain,application/json" hidden>
+  <hr><button class="hapus" id="a-hapus">Hapus progres</button>
+</div></header>
+<main id="layar"><div class="pita"><div class="isi"><h1>Hyakutabi</h1><p style="margin-top:10px">Seratus perjalanan, seratus kali latihan ujian bahasa Jepang. Kereta sedang disiapkan.</p></div></div></main>
+<noscript><div class="pita"><div class="isi"><p>Hyakutabi membutuhkan JavaScript. Aktifkan di pengaturan browsermu, lalu muat ulang.</p></div></div></noscript>
+<div class="baru" id="baru" hidden><span>Versi baru Hyakutabi sudah siap.</span><button class="tbl ki">Muat ulang</button></div>
+<div class="pesan" id="pesan" role="status"></div>
+<script src="js/gambar.js"></script>
+<script>document.body.insertAdjacentHTML('afterbegin', DEFS);</script>
+<script src="js/panorama.js"></script>
+<script src="js/inti.js"></script>
+<script src="js/alat.js"></script>
+<script src="js/berkas.js"></script>
+<script src="js/kuis.js"></script>
+<script src="js/masuk.js"></script>
+<script src="js/layar.js"></script>
+<script src="js/aplikasi.js"></script>
+</body>
+</html>
