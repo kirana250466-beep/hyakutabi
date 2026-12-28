@@ -19,6 +19,8 @@ _c = Cutlet(); _tg = fugashi.Tagger(); SR = 24000
 # ---------- teks menjadi bunyi. Furigana di isi.js selalu menang atas tebakan kamus ----------
 RUBY = re.compile(r'([0-9０-９,]*[一-龯々ヶ]+|[0-9０-９,]+)\[([^\]]*)\]')
 polos = lambda t: re.sub(r'\[[^\]]*\]', '', t)
+HURUF = dict(zip('ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ', 'エー ビー シー ディー イー エフ ジー エイチ アイ ジェー ケー エル エム エヌ オー ピー キュー アール エス ティー ユー ブイ ダブリュー エックス ワイ ゼット'.split()))
+eja = lambda t: re.sub('[Ａ-Ｚ]', lambda m: HURUF[m[0]], t)  # ＡＴＭ diucapkan エーティーエム
 def panjang(k):
     for a, b in ((r'([おこそとのほもよろごぞどぼぽょ])う', r'\1ー'), (r'([えけせてねへめれげぜでべぺ])い', r'\1ー'), (r'([うくすつぬふむゆるぐずぶぷゅ])う', r'\1ー')): k = re.sub(a, b, k)
     return k
@@ -84,7 +86,7 @@ def romaji(t):
         ps = p1
     out = ''
     for k, y in g: out = out.rstrip() + k + ' ' if y else out + satu(k) + ' '
-    out = re.sub(r'\s+', ' ', out).strip()
+    out = unicodedata.normalize('NFKC', re.sub(r'\s+', ' ', out).strip())
     for a, b in (('konnichiha', 'konnichiwa'), ('konbanha', 'konbanwa'), ('oyasumi nasai', 'oyasuminasai'), ('miso shiru', 'misoshiru')): out = out.replace(a, b)  # tulisan yang lazim
     return out
 
@@ -120,7 +122,7 @@ def nilai(t, a):
     import pyopenjtalk; h = dengar(a); hira = lambda x: re.sub(r'[^ぁ-んー]', '', x).replace('づ', 'ず').replace('ぢ', 'じ')
     mau = hira(''.join(u for _, u, _, tanda, *_ in kata(t) if not tanda)); dapat = hira(panjang(hira(jaconv.kata2hira(pyopenjtalk.g2p(unicodedata.normalize('NFKC', h), kana=True) or '')))); return difflib.SequenceMatcher(None, mau, dapat).ratio(), h
 def terbaik(t, v, luas=False):
-    t = t.rstrip('、'); satu = not re.search(r'[。？！…]', t); calon = None
+    t = eja(t.rstrip('、')); satu = not re.search(r'[。？！…]', t); calon = None
     if satu: pilihan = [(x, l, a, b, f) for x in ('f2', 'f1', 'f4', 'f3') for l in (.76, .84, .7, .92) for a, b in (('hai. ', '. hai.'), ('eːto, ', '. hai.')) for f in (.6, .35)] if luas else [('f2', .78), ('f2', .85), ('f1', .8)]
     else: pilihan = [(x, l) for x in ((v, 'f2', 'f1', 'm1') if luas else (v,)) for l in ((.84, .9, .78, .96) if luas else (.88, .82, .94))]
     for q in pilihan:
@@ -141,7 +143,7 @@ def journey(n, ulang=(), periksa=False):
         id_ = f'{kunci}|{v}|{t}'
         if id_ in lama and kunci not in ulang:
             a = lama[id_]
-            if periksa: s, h = nilai(t.rstrip('、'), a); s < .8 and ragu.append((kunci, polos(t), h, round(s, 2)))
+            if periksa: s, h = nilai(eja(t.rstrip('、')), a); s < .8 and ragu.append((kunci, polos(t), h, round(s, 2)))
         else:
             s, h, a = terbaik(t, v, kunci in ulang)
             if s < .8 or kunci in ulang: ragu.append((kunci, polos(t), h, round(float(s), 2)))
