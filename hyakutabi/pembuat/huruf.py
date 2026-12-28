@@ -1,10 +1,24 @@
 """Buat ulang huruf di situs/huruf/ (dipakai kalau journey baru memuat kanji di luar daftar).
    pip install fonttools brotli; npm i @expo-google-fonts/zen-maru-gothic @expo-google-fonts/dotgothic16 @expo-google-fonts/klee-one
    python3 huruf.py <folder node_modules> [berkas teks berisi kanji tambahan ...]
-   Daftar karakternya disimpan di huruf-karakter.txt dan dibaca pembuat/kemas.mjs saat memeriksa paket."""
-import sys, glob, os, subprocess, tempfile
-D = os.path.dirname(os.path.abspath(__file__)); KE = D + '/../situs/huruf/'; N = sys.argv[1] + '/@expo-google-fonts/'
-baca = lambda f: open(f, encoding='utf-8', errors='ignore').read()
+   Daftar karakternya disimpan di huruf-karakter.txt dan dibaca pembuat/kemas.mjs saat memeriksa paket.
+
+   Untuk journey baru cukup:  python3 huruf.py --tambahan <folder node_modules> 5 6 7 8
+   Kanji di luar huruf bawaan ditanam di bunyi.js journey itu, jadi folder situs/huruf/ tidak perlu diubah."""
+import sys, glob, os, subprocess, tempfile, base64, re
+D = os.path.dirname(os.path.abspath(__file__)); KE = D + '/../situs/huruf/'; baca = lambda f: open(f, encoding='utf-8', errors='ignore').read()
+if sys.argv[1] == '--tambahan':
+    N = sys.argv[2] + '/@expo-google-fonts/zen-maru-gothic/'; punya = set(baca(D + '/huruf-karakter.txt'))
+    for n in sys.argv[3:]:
+        J = f'{D}/../situs/journey/{n}/'; k = sorted({c for c in baca(J + 'isi.js') + baca(J + 'gambar.js') if '\u4e00' <= c <= '\u9fff'} - punya); b = re.sub(r'\n/\* huruf tambahan.*', '', baca(J + 'bunyi.js'), flags=re.S).rstrip('\n') + '\n'
+        if k:
+            d = []
+            for w, t in ((700, '700Bold/ZenMaruGothic_700Bold.ttf'), (900, '900Black/ZenMaruGothic_900Black.ttf')):
+                h = tempfile.mktemp('.woff2'); subprocess.run([sys.executable, '-m', 'fontTools.subset', N + t, '--text=' + ''.join(k), '--output-file=' + h, '--flavor=woff2', '--no-hinting', '--layout-features=', '--name-IDs='], check=True); d.append([w, base64.b64encode(open(h, 'rb').read()).decode()]); os.unlink(h)
+            b += f"/* huruf tambahan: {''.join(k)} */\ntypeof FontFace === 'undefined' || [" + ', '.join(f"[{w}, '{x}']" for w, x in d) + "].forEach(([w, d]) => document.fonts.add(new FontFace('Zen Maru Gothic', `url(data:font/woff2;base64,${d})`, { weight: String(w), unicodeRange: '" + ','.join(f'U+{ord(c):X}' for c in k) + "' })));\n"
+        open(J + 'bunyi.js', 'w', encoding='utf-8').write(b); print('journey', n, 'huruf tambahan:', ''.join(k) or '-')
+    sys.exit()
+N = sys.argv[1] + '/@expo-google-fonts/'
 teks = ''.join(map(baca, glob.glob(D + '/../situs/js/*.js') + glob.glob(D + '/../situs/journey/*/*.js') + sys.argv[2:]))
 lama = baca(D + '/huruf-karakter.txt') if os.path.exists(D + '/huruf-karakter.txt') else ''
 kanji = {c for c in teks + lama if '\u4e00' <= c <= '\u9fff'} | set('々ヶ〆')
