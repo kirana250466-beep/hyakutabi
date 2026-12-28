@@ -1,0 +1,217 @@
+{
+ "journey": [
+  {
+   "n": 9,
+   "kana": "はなのさと",
+   "nama": "花の里",
+   "romaji": "Hananosato",
+   "arti": "desa bunga",
+   "waktu": "pagi",
+   "warna": "#C9527F",
+   "v": "cee31a29",
+   "besar": 2541171,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "loak",
+     "L": 16,
+     "judul": "Pasar loak Minggu pagi",
+     "t": 10,
+     "alat": "diskon"
+    },
+    {
+     "k": "sapaan",
+     "L": 1,
+     "judul": "Komik sepuluh sapaan",
+     "t": 10
+    },
+    {
+     "k": "buah",
+     "L": 5,
+     "judul": "Pasar pagi di atas truk",
+     "t": 10
+    },
+    {
+     "k": "dapurkantor",
+     "L": 8,
+     "judul": "Menyiapkan teh di kantor",
+     "t": 10,
+     "alat": "posisi"
+    },
+    {
+     "k": "hanami",
+     "L": 12,
+     "judul": "Piknik di bawah sakura",
+     "t": 10
+    },
+    {
+     "k": "bandara",
+     "L": 13,
+     "judul": "Di bandara",
+     "t": 10
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kana": "しおさい",
+   "nama": "潮騒",
+   "romaji": "Shiosai",
+   "arti": "suara ombak",
+   "waktu": "siang",
+   "warna": "#1593A8",
+   "v": "b7eb3dd5",
+   "besar": 2687272,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "pantai",
+     "L": 18,
+     "judul": "Liburan musim panas di pantai",
+     "t": 10,
+     "alat": "ingin"
+    },
+    {
+     "k": "tiket",
+     "L": 6,
+     "judul": "Memesan dengan mesin tiket",
+     "t": 10,
+     "alat": "hitung"
+    },
+    {
+     "k": "negara",
+     "L": 3,
+     "judul": "Pesta antarbangsa",
+     "t": 10
+    },
+    {
+     "k": "persiapan",
+     "L": 10,
+     "judul": "Menyiapkan ruang acara",
+     "t": 10
+    },
+    {
+     "k": "kolam",
+     "L": 9,
+     "judul": "Kolam renang umum",
+     "t": 10,
+     "alat": "jam"
+    },
+    {
+     "k": "elektronik",
+     "L": 15,
+     "judul": "Toko elektronik",
+     "t": 10,
+     "alat": "lantai"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kana": "もみじざか",
+   "nama": "紅葉坂",
+   "romaji": "Momijizaka",
+   "arti": "lereng daun momiji",
+   "waktu": "sore",
+   "warna": "#C4472B",
+   "v": "54adcab4",
+   "besar": 2645176,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "kotatua",
+     "L": 14,
+     "judul": "Kota tua di sore hari",
+     "t": 10
+    },
+    {
+     "k": "kenangan",
+     "L": 17,
+     "judul": "Papan perjalanan ke Kyoto",
+     "t": 10,
+     "alat": "lampau"
+    },
+    {
+     "k": "petajepang",
+     "L": 4,
+     "judul": "Keluarga di seluruh Jepang",
+     "t": 10,
+     "alat": "umur"
+    },
+    {
+     "k": "asrama",
+     "L": 7,
+     "judul": "Kamar asrama",
+     "t": 10,
+     "alat": "remot"
+    },
+    {
+     "k": "benda",
+     "L": 2,
+     "judul": "Isi tas dalam bahasa Jepang",
+     "t": 10
+    },
+    {
+     "k": "hobidalam",
+     "L": 11,
+     "judul": "Sepuluh jendela, sepuluh hobi",
+     "t": 10,
+     "alat": "sering"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kana": "ほたるがわ",
+   "nama": "蛍川",
+   "romaji": "Hotarugawa",
+   "arti": "sungai kunang-kunang",
+   "waktu": "malam",
+   "warna": "#5C7A1F",
+   "v": "17a73c91",
+   "besar": 2642622,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "festival",
+     "L": 16,
+     "judul": "Warung festival musim panas",
+     "t": 10,
+     "alat": "angka"
+    },
+    {
+     "k": "keretamalam",
+     "L": 13,
+     "judul": "Kereta malam",
+     "t": 10
+    },
+    {
+     "k": "makanmalam",
+     "L": 5,
+     "judul": "Makan malam bersama",
+     "t": 10
+    },
+    {
+     "k": "dapur",
+     "L": 10,
+     "judul": "Perintah di dapur",
+     "t": 10
+    },
+    {
+     "k": "shift",
+     "L": 9,
+     "judul": "Jadwal kerja bergilir",
+     "t": 10,
+     "alat": "tanggal"
+    },
+    {
+     "k": "tanabata",
+     "L": 18,
+     "judul": "Harapan di pohon bambu",
+     "t": 10,
+     "alat": "ingin"
+    }
+   ]
+  }
+ ]
+}

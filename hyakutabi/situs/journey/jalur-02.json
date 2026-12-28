@@ -1,0 +1,216 @@
+{
+ "journey": [
+  {
+   "n": 5,
+   "kana": "わかばの",
+   "nama": "若葉野",
+   "romaji": "Wakabano",
+   "arti": "ladang daun muda",
+   "waktu": "pagi",
+   "warna": "#2B8A57",
+   "v": "15a1610d",
+   "besar": 2736995,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "sehari",
+     "L": 9,
+     "judul": "Satu hari Ken",
+     "t": 10,
+     "alat": "jam"
+    },
+    {
+     "k": "burger",
+     "L": 6,
+     "judul": "Restoran burger",
+     "t": 10,
+     "alat": "hitung"
+    },
+    {
+     "k": "kakek",
+     "L": 4,
+     "judul": "Di rumah kakek Ken",
+     "t": 10,
+     "alat": "umur"
+    },
+    {
+     "k": "fasilitas",
+     "L": 14,
+     "judul": "Di sekitar stasiun",
+     "t": 10
+    },
+    {
+     "k": "gudang",
+     "L": 10,
+     "judul": "Pinjam alat kerja",
+     "t": 10,
+     "alat": "posisi"
+    },
+    {
+     "k": "akhirpekan",
+     "L": 17,
+     "judul": "Akhir pekan yang lalu",
+     "t": 10,
+     "alat": "lampau"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kana": "みなとまえ",
+   "nama": "港前",
+   "romaji": "Minatomae",
+   "arti": "depan pelabuhan",
+   "waktu": "siang",
+   "warna": "#B5622B",
+   "v": "2c340bbb",
+   "besar": 2513919,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "bus",
+     "L": 13,
+     "judul": "Naik bus ke pelabuhan",
+     "t": 10
+    },
+    {
+     "k": "baju",
+     "L": 15,
+     "judul": "Toko baju",
+     "t": 10,
+     "alat": "angka"
+    },
+    {
+     "k": "kerjaan",
+     "L": 3,
+     "judul": "Orang-orang di pelabuhan",
+     "t": 10
+    },
+    {
+     "k": "bahan",
+     "L": 5,
+     "judul": "Bahan masakan Sari",
+     "t": 10
+    },
+    {
+     "k": "olahraga",
+     "L": 11,
+     "judul": "Olahraga di taman pelabuhan",
+     "t": 10,
+     "alat": "sering"
+    },
+    {
+     "k": "pulang",
+     "L": 1,
+     "judul": "Berangkat dan pulang",
+     "t": 10
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kana": "ゆきのした",
+   "nama": "雪ノ下",
+   "romaji": "Yukinoshita",
+   "arti": "di bawah salju",
+   "waktu": "sore",
+   "warna": "#5B6FB5",
+   "v": "6b658af4",
+   "besar": 2655686,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "apartemen",
+     "L": 7,
+     "judul": "Mencari tempat tinggal",
+     "t": 10
+    },
+    {
+     "k": "supermalam",
+     "L": 16,
+     "judul": "Supermarket malam hari",
+     "t": 10,
+     "alat": "diskon"
+    },
+    {
+     "k": "acara",
+     "L": 12,
+     "judul": "Acara sepanjang tahun",
+     "t": 10,
+     "alat": "tanggal"
+    },
+    {
+     "k": "kelasmalam",
+     "L": 2,
+     "judul": "Kelas bahasa Jepang malam",
+     "t": 10
+    },
+    {
+     "k": "kantorbaru",
+     "L": 8,
+     "judul": "Siapa ada di mana?",
+     "t": 10,
+     "alat": "lantai"
+    },
+    {
+     "k": "musimdingin",
+     "L": 18,
+     "judul": "Liburan musim dingin",
+     "t": 9,
+     "alat": "ingin"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kana": "つきみだい",
+   "nama": "月見台",
+   "romaji": "Tsukimidai",
+   "arti": "bukit melihat bulan",
+   "waktu": "malam",
+   "warna": "#8A6A1F",
+   "v": "70b231b0",
+   "besar": 2579275,
+   "kanji": 16,
+   "materi": [
+    {
+     "k": "ruangmalam",
+     "L": 7,
+     "judul": "Ruang keluarga di malam hari",
+     "t": 10,
+     "alat": "remot"
+    },
+    {
+     "k": "izakaya",
+     "L": 12,
+     "judul": "Ajakan makan malam",
+     "t": 10
+    },
+    {
+     "k": "kafe",
+     "L": 5,
+     "judul": "Kafe malam hari",
+     "t": 10
+    },
+    {
+     "k": "arah",
+     "L": 14,
+     "judul": "Menunjukkan jalan",
+     "t": 10
+    },
+    {
+     "k": "obat",
+     "L": 15,
+     "judul": "Toko obat",
+     "t": 10
+    },
+    {
+     "k": "cuaca",
+     "L": 17,
+     "judul": "Foto-foto perjalanan",
+     "t": 10
+    }
+   ]
+  }
+ ]
+}
